@@ -1,4 +1,4 @@
-console.log("Git Flow Project - Version 1.0");
+console.log("Git Flow Project - Version 1.0 Relase");
 
 function login() {
     console.log("Login feature implemented.");
