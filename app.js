@@ -5,3 +5,15 @@ function login() {
 }
 
 login();
+
+function showUI() {
+    console.log("UI component loaded.");
+}
+
+showUI();
+
+function renderButton() {
+    console.log("Button rendered.");
+}
+
+renderButton();
