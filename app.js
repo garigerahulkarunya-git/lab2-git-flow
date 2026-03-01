@@ -11,3 +11,9 @@ function showUI() {
 }
 
 showUI();
+
+function renderButton() {
+    console.log("Button rendered.");
+}
+
+renderButton();
