@@ -5,3 +5,9 @@ function login() {
 }
 
 login();
+
+function showUI() {
+    console.log("UI component loaded.");
+}
+
+showUI();
